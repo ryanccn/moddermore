@@ -34,7 +34,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Lint
-        run: pnpm run lint -f @microsoft/eslint-formatter-sarif -o /tmp/lint.sarif
+        run: pnpm run lint -f ./node_modules/eslint-sarif-next/dist/index.js -o /tmp/lint.sarif
         continue-on-error: true
 
       - name: Strip suppressed results
